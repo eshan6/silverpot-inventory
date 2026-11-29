@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:06:49+00:00",
+  "generated_at": "2026-11-29T14:09:18+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -46,12 +46,12 @@
       "sku": "CA-1KR5-XQKF",
       "asin": "B0DLNXW93Y",
       "website_product_id": "",
-      "available": 19,
+      "available": 17,
       "in_stock": true,
-      "fba": 19,
+      "fba": 17,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 68.0,
       "inbound": 0
     },
     {
@@ -486,7 +486,7 @@
       "fba": 208,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 1456.0,
+      "days_of_cover": 1664.0,
       "inbound": 0
     },
     {
@@ -501,7 +501,7 @@
       "fba": 195,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 260.0,
+      "days_of_cover": 312.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 223,
+      "available": 222,
       "in_stock": true,
-      "fba": 196,
+      "fba": 195,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 356.8,
+      "days_of_cover": 444.0,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 189,
       "wfs": 25,
       "buffer": 0,
-      "days_of_cover": 285.3,
+      "days_of_cover": 428.0,
       "inbound": 0
     }
   ]
