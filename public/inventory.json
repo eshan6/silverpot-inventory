@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:49:12+00:00",
+  "generated_at": "2026-12-01T04:10:48+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 89,
       "wfs": 4,
       "buffer": 0,
-      "days_of_cover": 93.0,
+      "days_of_cover": 106.3,
       "inbound": 0
     },
     {
@@ -361,12 +361,12 @@
       "sku": "DL-EEDT-MG20",
       "asin": "B0DLWRZ5NY",
       "website_product_id": "",
-      "available": 7,
+      "available": 5,
       "in_stock": true,
-      "fba": 4,
+      "fba": 2,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 4.1,
+      "days_of_cover": 2.5,
       "inbound": 0
     },
     {
@@ -496,12 +496,12 @@
       "sku": "SE-3UPE-IO7M",
       "asin": "",
       "website_product_id": "",
-      "available": 194,
+      "available": 187,
       "in_stock": true,
-      "fba": 194,
+      "fba": 187,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 258.7,
+      "days_of_cover": 124.7,
       "inbound": 0
     },
     {
@@ -516,7 +516,7 @@
       "fba": 66,
       "wfs": 62,
       "buffer": 0,
-      "days_of_cover": 341.3,
+      "days_of_cover": 512.0,
       "inbound": 0
     },
     {
@@ -531,7 +531,7 @@
       "fba": 193,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 352.0,
+      "days_of_cover": 586.7,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 214,
+      "available": 213,
       "in_stock": true,
-      "fba": 189,
+      "fba": 188,
       "wfs": 25,
       "buffer": 0,
-      "days_of_cover": 570.7,
+      "days_of_cover": 568.0,
       "inbound": 0
     }
   ]
