@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:51:47+00:00",
+  "generated_at": "2026-12-05T14:14:24+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 88,
+      "available": 89,
       "in_stock": true,
-      "fba": 84,
+      "fba": 85,
       "wfs": 4,
       "buffer": 0,
-      "days_of_cover": 78.2,
+      "days_of_cover": 77.9,
       "inbound": 0
     },
     {
@@ -316,12 +316,12 @@
       "sku": "9J-T8HS-C66T",
       "asin": "B0DLV1PB82",
       "website_product_id": "",
-      "available": 23,
+      "available": 22,
       "in_stock": true,
-      "fba": 23,
+      "fba": 22,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 176.0,
       "inbound": 0
     },
     {
@@ -366,7 +366,7 @@
       "fba": 2,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 2.5,
+      "days_of_cover": 17.5,
       "inbound": 0
     },
     {
@@ -481,12 +481,12 @@
       "sku": "LI-IE63-L7K3",
       "asin": "",
       "website_product_id": "",
-      "available": 207,
+      "available": 205,
       "in_stock": true,
-      "fba": 207,
+      "fba": 205,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 1656.0,
+      "days_of_cover": 546.7,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 220,
+      "available": 219,
       "in_stock": true,
-      "fba": 193,
+      "fba": 192,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 586.7,
+      "days_of_cover": 438.0,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 208,
+      "available": 207,
       "in_stock": true,
-      "fba": 184,
+      "fba": 183,
       "wfs": 24,
       "buffer": 0,
-      "days_of_cover": 277.3,
+      "days_of_cover": 236.6,
       "inbound": 0
     }
   ]
