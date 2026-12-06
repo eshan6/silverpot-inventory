@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:14:24+00:00",
+  "generated_at": "2026-12-06T14:19:06+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 89,
+      "available": 87,
       "in_stock": true,
-      "fba": 85,
-      "wfs": 4,
+      "fba": 84,
+      "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 77.9,
+      "days_of_cover": 76.1,
       "inbound": 0
     },
     {
@@ -166,12 +166,12 @@
       "sku": "3X-OSTW-866E",
       "asin": "B0DLTJQ2VK",
       "website_product_id": "",
-      "available": 59,
+      "available": 58,
       "in_stock": true,
       "fba": 6,
-      "wfs": 53,
+      "wfs": 52,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 464.0,
       "inbound": 0
     },
     {
@@ -366,7 +366,7 @@
       "fba": 2,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 17.5,
+      "days_of_cover": 20.0,
       "inbound": 0
     },
     {
@@ -481,12 +481,12 @@
       "sku": "LI-IE63-L7K3",
       "asin": "",
       "website_product_id": "",
-      "available": 205,
+      "available": 204,
       "in_stock": true,
-      "fba": 205,
+      "fba": 204,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 546.7,
+      "days_of_cover": 408.0,
       "inbound": 0
     },
     {
@@ -501,7 +501,7 @@
       "fba": 183,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 80.1,
+      "days_of_cover": 98.5,
       "inbound": 0
     },
     {
@@ -511,12 +511,12 @@
       "sku": "X4-NBPO-69NU",
       "asin": "",
       "website_product_id": "",
-      "available": 127,
+      "available": 126,
       "in_stock": true,
       "fba": 66,
-      "wfs": 61,
+      "wfs": 60,
       "buffer": 0,
-      "days_of_cover": 508.0,
+      "days_of_cover": 336.0,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 207,
+      "available": 206,
       "in_stock": true,
       "fba": 183,
-      "wfs": 24,
+      "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 236.6,
+      "days_of_cover": 206.0,
       "inbound": 0
     }
   ]
