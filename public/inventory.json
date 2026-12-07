@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:19:06+00:00",
+  "generated_at": "2026-12-07T16:53:34+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -51,7 +51,7 @@
       "fba": 17,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 68.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -121,12 +121,12 @@
       "sku": "UZ-LPS9-WKKW",
       "asin": "B0DLTGRYKT",
       "website_product_id": "",
-      "available": 26,
+      "available": 25,
       "in_stock": true,
       "fba": 16,
-      "wfs": 10,
+      "wfs": 9,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 200.0,
       "inbound": 0
     },
     {
@@ -301,12 +301,12 @@
       "sku": "TG-34ZG-5OMZ",
       "asin": "B0DLTZBL9P",
       "website_product_id": "",
-      "available": 5,
+      "available": 4,
       "in_stock": true,
-      "fba": 5,
+      "fba": 4,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 40.0,
+      "days_of_cover": 16.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 219,
+      "available": 218,
       "in_stock": true,
-      "fba": 192,
+      "fba": 191,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 438.0,
+      "days_of_cover": 436.0,
       "inbound": 0
     },
     {
