@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:53:34+00:00",
+  "generated_at": "2026-12-08T03:09:30+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 84,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 76.1,
+      "days_of_cover": 87.0,
       "inbound": 0
     },
     {
@@ -501,7 +501,7 @@
       "fba": 183,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 98.5,
+      "days_of_cover": 106.8,
       "inbound": 0
     },
     {
@@ -516,7 +516,7 @@
       "fba": 66,
       "wfs": 60,
       "buffer": 0,
-      "days_of_cover": 336.0,
+      "days_of_cover": 504.0,
       "inbound": 0
     },
     {
@@ -531,7 +531,7 @@
       "fba": 191,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 436.0,
+      "days_of_cover": 872.0,
       "inbound": 0
     },
     {
