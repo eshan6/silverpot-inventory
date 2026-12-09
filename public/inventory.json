@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:09:30+00:00",
+  "generated_at": "2026-12-09T00:18:04+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 87,
+      "available": 85,
       "in_stock": true,
-      "fba": 84,
+      "fba": 82,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 87.0,
+      "days_of_cover": 66.1,
       "inbound": 0
     },
     {
@@ -61,12 +61,12 @@
       "sku": "70-3R1B-6H3T",
       "asin": "B0DLP4BVW1",
       "website_product_id": "",
-      "available": 7,
+      "available": 6,
       "in_stock": true,
       "fba": 0,
-      "wfs": 7,
+      "wfs": 6,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 48.0,
       "inbound": 0
     },
     {
@@ -366,7 +366,7 @@
       "fba": 2,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 20.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -391,9 +391,9 @@
       "sku": "LC-V1UX-GB2V",
       "asin": "B0DLWTCTQX",
       "website_product_id": "",
-      "available": 26,
+      "available": 27,
       "in_stock": true,
-      "fba": 18,
+      "fba": 19,
       "wfs": 8,
       "buffer": 0,
       "days_of_cover": null,
@@ -501,7 +501,7 @@
       "fba": 183,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 106.8,
+      "days_of_cover": 256.2,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 183,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 206.0,
+      "days_of_cover": 235.4,
       "inbound": 0
     }
   ]
