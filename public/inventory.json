@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:18:04+00:00",
+  "generated_at": "2026-12-10T04:32:20+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,8 +21,8 @@
       "fba": 82,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 66.1,
-      "inbound": 0
+      "days_of_cover": 85.0,
+      "inbound": 48
     },
     {
       "internal_code": "2202US",
@@ -37,7 +37,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 72
     },
     {
       "internal_code": "2203US",
@@ -97,7 +97,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 108
     },
     {
       "internal_code": "2208US",
@@ -106,12 +106,12 @@
       "sku": "2R-SB56-O2TT",
       "asin": "B0DLTJD2Y4",
       "website_product_id": "",
-      "available": 25,
+      "available": 24,
       "in_stock": true,
-      "fba": 25,
+      "fba": 24,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 192.0,
       "inbound": 0
     },
     {
@@ -217,7 +217,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 30
     },
     {
       "internal_code": "2218US",
@@ -232,7 +232,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 6
     },
     {
       "internal_code": "2219US",
@@ -246,8 +246,8 @@
       "fba": 0,
       "wfs": 1,
       "buffer": 0,
-      "days_of_cover": 8.0,
-      "inbound": 0
+      "days_of_cover": null,
+      "inbound": 12
     },
     {
       "internal_code": "2221US",
@@ -262,7 +262,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 90
     },
     {
       "internal_code": "2222US",
@@ -277,7 +277,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 180
     },
     {
       "internal_code": "2223US",
@@ -292,7 +292,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 150
     },
     {
       "internal_code": "2224US",
@@ -301,13 +301,13 @@
       "sku": "TG-34ZG-5OMZ",
       "asin": "B0DLTZBL9P",
       "website_product_id": "",
-      "available": 4,
-      "in_stock": true,
-      "fba": 4,
+      "available": 0,
+      "in_stock": false,
+      "fba": 0,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 16.0,
-      "inbound": 0
+      "days_of_cover": 0.0,
+      "inbound": 90
     },
     {
       "internal_code": "2225US",
@@ -322,7 +322,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": 176.0,
-      "inbound": 0
+      "inbound": 18
     },
     {
       "internal_code": "2226US",
@@ -337,7 +337,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 60
     },
     {
       "internal_code": "2227US",
@@ -352,7 +352,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 66
     },
     {
       "internal_code": "2228US",
@@ -367,7 +367,7 @@
       "wfs": 3,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 36
     },
     {
       "internal_code": "2229US",
@@ -382,7 +382,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 180
     },
     {
       "internal_code": "2231US",
@@ -397,7 +397,7 @@
       "wfs": 8,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 6
     },
     {
       "internal_code": "2232US",
@@ -412,7 +412,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 12
     },
     {
       "internal_code": "2233US",
@@ -427,7 +427,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 12
     },
     {
       "internal_code": "2234US",
@@ -457,7 +457,7 @@
       "wfs": 0,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 120
     },
     {
       "internal_code": "2242US",
@@ -472,7 +472,7 @@
       "wfs": 5,
       "buffer": 0,
       "days_of_cover": null,
-      "inbound": 0
+      "inbound": 30
     },
     {
       "internal_code": "2301US",
@@ -486,7 +486,7 @@
       "fba": 204,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 408.0,
+      "days_of_cover": 544.0,
       "inbound": 0
     },
     {
@@ -501,7 +501,7 @@
       "fba": 183,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 256.2,
+      "days_of_cover": 1281.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 218,
+      "available": 216,
       "in_stock": true,
-      "fba": 191,
+      "fba": 189,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 872.0,
+      "days_of_cover": 432.0,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 206,
+      "available": 204,
       "in_stock": true,
-      "fba": 183,
+      "fba": 181,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 235.4,
+      "days_of_cover": 233.1,
       "inbound": 0
     }
   ]
