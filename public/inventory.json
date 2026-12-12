@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:47:10+00:00",
+  "generated_at": "2026-12-12T06:44:52+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 85,
+      "available": 83,
       "in_stock": true,
-      "fba": 82,
+      "fba": 80,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 85.0,
+      "days_of_cover": 96.8,
       "inbound": 48
     },
     {
@@ -106,12 +106,12 @@
       "sku": "2R-SB56-O2TT",
       "asin": "B0DLTJD2Y4",
       "website_product_id": "",
-      "available": 24,
+      "available": 23,
       "in_stock": true,
-      "fba": 24,
+      "fba": 23,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 192.0,
+      "days_of_cover": 92.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 216,
+      "available": 214,
       "in_stock": true,
-      "fba": 189,
+      "fba": 187,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 432.0,
+      "days_of_cover": 285.3,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 181,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 272.0,
+      "days_of_cover": 408.0,
       "inbound": 0
     }
   ]
