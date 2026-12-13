@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:44:52+00:00",
+  "generated_at": "2026-12-13T05:21:42+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 80,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 96.8,
+      "days_of_cover": 110.7,
       "inbound": 48
     },
     {
@@ -321,7 +321,7 @@
       "fba": 22,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 176.0,
+      "days_of_cover": null,
       "inbound": 18
     },
     {
@@ -466,12 +466,12 @@
       "sku": "Y5-C6HY-68LV",
       "asin": "B0DLWTG5XN",
       "website_product_id": "",
-      "available": 5,
+      "available": 4,
       "in_stock": true,
       "fba": 0,
-      "wfs": 5,
+      "wfs": 4,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 32.0,
       "inbound": 30
     },
     {
@@ -486,7 +486,7 @@
       "fba": 204,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 544.0,
+      "days_of_cover": 1632.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 214,
+      "available": 213,
       "in_stock": true,
-      "fba": 187,
+      "fba": 186,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 285.3,
+      "days_of_cover": 284.0,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 181,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 408.0,
+      "days_of_cover": 544.0,
       "inbound": 0
     }
   ]
