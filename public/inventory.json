@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:21:42+00:00",
+  "generated_at": "2026-12-14T04:33:54+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 83,
+      "available": 82,
       "in_stock": true,
-      "fba": 80,
+      "fba": 79,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 110.7,
+      "days_of_cover": 131.2,
       "inbound": 48
     },
     {
@@ -171,7 +171,7 @@
       "fba": 6,
       "wfs": 52,
       "buffer": 0,
-      "days_of_cover": 464.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -211,12 +211,12 @@
       "sku": "8L-FFDL-RR3O",
       "asin": "B0DLTZ2612",
       "website_product_id": "",
-      "available": 8,
+      "available": 7,
       "in_stock": true,
-      "fba": 8,
+      "fba": 7,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 56.0,
       "inbound": 30
     },
     {
@@ -481,12 +481,12 @@
       "sku": "LI-IE63-L7K3",
       "asin": "",
       "website_product_id": "",
-      "available": 204,
+      "available": 202,
       "in_stock": true,
-      "fba": 204,
+      "fba": 202,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 1632.0,
+      "days_of_cover": 808.0,
       "inbound": 0
     },
     {
@@ -516,7 +516,7 @@
       "fba": 66,
       "wfs": 58,
       "buffer": 0,
-      "days_of_cover": 330.7,
+      "days_of_cover": 496.0,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 181,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 544.0,
+      "days_of_cover": 816.0,
       "inbound": 0
     }
   ]
