@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:33:54+00:00",
+  "generated_at": "2026-12-15T10:58:21+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 82,
+      "available": 78,
       "in_stock": true,
-      "fba": 79,
+      "fba": 75,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 131.2,
+      "days_of_cover": 69.3,
       "inbound": 48
     },
     {
@@ -106,12 +106,12 @@
       "sku": "2R-SB56-O2TT",
       "asin": "B0DLTJD2Y4",
       "website_product_id": "",
-      "available": 23,
+      "available": 22,
       "in_stock": true,
-      "fba": 23,
+      "fba": 22,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 92.0,
+      "days_of_cover": 58.7,
       "inbound": 0
     },
     {
@@ -126,7 +126,7 @@
       "fba": 16,
       "wfs": 9,
       "buffer": 0,
-      "days_of_cover": 200.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -306,7 +306,7 @@
       "fba": 2,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 2.8,
+      "days_of_cover": 3.5,
       "inbound": 90
     },
     {
@@ -496,12 +496,12 @@
       "sku": "SE-3UPE-IO7M",
       "asin": "",
       "website_product_id": "",
-      "available": 183,
+      "available": 182,
       "in_stock": true,
-      "fba": 183,
+      "fba": 182,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 1456.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 213,
+      "available": 214,
       "in_stock": true,
-      "fba": 186,
+      "fba": 187,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 284.0,
+      "days_of_cover": 299.6,
       "inbound": 0
     },
     {
