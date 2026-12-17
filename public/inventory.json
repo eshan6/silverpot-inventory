@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:04:10+00:00",
+  "generated_at": "2026-12-17T11:37:17+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 75,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 69.3,
+      "days_of_cover": 89.1,
       "inbound": 48
     },
     {
@@ -66,7 +66,7 @@
       "fba": 0,
       "wfs": 6,
       "buffer": 0,
-      "days_of_cover": 48.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -106,12 +106,12 @@
       "sku": "2R-SB56-O2TT",
       "asin": "B0DLTJD2Y4",
       "website_product_id": "",
-      "available": 22,
+      "available": 21,
       "in_stock": true,
-      "fba": 22,
+      "fba": 21,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 58.7,
+      "days_of_cover": 42.0,
       "inbound": 0
     },
     {
@@ -241,12 +241,12 @@
       "sku": "LW-IYO9-UF6F",
       "asin": "B0DLV19X7Y",
       "website_product_id": "",
-      "available": 1,
-      "in_stock": true,
+      "available": 0,
+      "in_stock": false,
       "fba": 0,
-      "wfs": 1,
+      "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 0.0,
       "inbound": 12
     },
     {
@@ -301,12 +301,12 @@
       "sku": "TG-34ZG-5OMZ",
       "asin": "B0DLTZBL9P",
       "website_product_id": "",
-      "available": 2,
+      "available": 1,
       "in_stock": true,
-      "fba": 2,
+      "fba": 1,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 3.5,
+      "days_of_cover": 1.4,
       "inbound": 90
     },
     {
@@ -496,12 +496,12 @@
       "sku": "SE-3UPE-IO7M",
       "asin": "",
       "website_product_id": "",
-      "available": 182,
+      "available": 180,
       "in_stock": true,
-      "fba": 182,
+      "fba": 180,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 1456.0,
+      "days_of_cover": 480.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 214,
+      "available": 213,
       "in_stock": true,
-      "fba": 187,
+      "fba": 186,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 299.6,
+      "days_of_cover": 248.5,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 204,
+      "available": 203,
       "in_stock": true,
-      "fba": 181,
+      "fba": 180,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 816.0,
+      "days_of_cover": 541.3,
       "inbound": 0
     }
   ]
