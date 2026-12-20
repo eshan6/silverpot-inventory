@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:41:28+00:00",
+  "generated_at": "2026-12-20T10:44:44+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 77,
+      "available": 76,
       "in_stock": true,
-      "fba": 74,
+      "fba": 73,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 59.9,
+      "days_of_cover": 66.5,
       "inbound": 48
     },
     {
@@ -111,7 +111,7 @@
       "fba": 21,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 56.0,
+      "days_of_cover": 84.0,
       "inbound": 0
     },
     {
@@ -511,12 +511,12 @@
       "sku": "X4-NBPO-69NU",
       "asin": "",
       "website_product_id": "",
-      "available": 123,
+      "available": 121,
       "in_stock": true,
       "fba": 66,
-      "wfs": 57,
+      "wfs": 55,
       "buffer": 0,
-      "days_of_cover": 984.0,
+      "days_of_cover": 322.7,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 212,
+      "available": 211,
       "in_stock": true,
-      "fba": 185,
+      "fba": 184,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 212.0,
+      "days_of_cover": 253.2,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 202,
+      "available": 201,
       "in_stock": true,
-      "fba": 179,
+      "fba": 178,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 808.0,
+      "days_of_cover": 536.0,
       "inbound": 0
     }
   ]
