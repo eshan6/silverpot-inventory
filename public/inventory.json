@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:44:44+00:00",
+  "generated_at": "2026-12-21T12:53:17+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 76,
+      "available": 73,
       "in_stock": true,
-      "fba": 73,
+      "fba": 70,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 66.5,
+      "days_of_cover": 46.5,
       "inbound": 48
     },
     {
@@ -471,7 +471,7 @@
       "fba": 0,
       "wfs": 4,
       "buffer": 0,
-      "days_of_cover": 32.0,
+      "days_of_cover": null,
       "inbound": 30
     },
     {
@@ -481,12 +481,12 @@
       "sku": "LI-IE63-L7K3",
       "asin": "",
       "website_product_id": "",
-      "available": 202,
+      "available": 200,
       "in_stock": true,
-      "fba": 202,
+      "fba": 200,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 808.0,
+      "days_of_cover": 400.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 211,
+      "available": 210,
       "in_stock": true,
-      "fba": 184,
+      "fba": 183,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 253.2,
+      "days_of_cover": 252.0,
       "inbound": 0
     },
     {
