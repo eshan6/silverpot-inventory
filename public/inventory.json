@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:20:51+00:00",
+  "generated_at": "2026-12-25T12:06:13+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 66,
+      "available": 65,
       "in_stock": true,
-      "fba": 63,
+      "fba": 62,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 35.5,
+      "days_of_cover": 32.5,
       "inbound": 48
     },
     {
@@ -111,7 +111,7 @@
       "fba": 21,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 168.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -246,7 +246,7 @@
       "fba": 0,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 0.0,
+      "days_of_cover": null,
       "inbound": 12
     },
     {
@@ -501,7 +501,7 @@
       "fba": 181,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 633.5,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 206,
+      "available": 205,
       "in_stock": true,
-      "fba": 179,
+      "fba": 178,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 160.2,
+      "days_of_cover": 159.4,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 177,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 400.0,
+      "days_of_cover": 533.3,
       "inbound": 0
     }
   ]
