@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:37:19+00:00",
+  "generated_at": "2026-12-27T11:43:39+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 60,
       "wfs": 3,
       "buffer": 0,
-      "days_of_cover": 31.5,
+      "days_of_cover": 36.0,
       "inbound": 48
     },
     {
@@ -241,10 +241,10 @@
       "sku": "LW-IYO9-UF6F",
       "asin": "B0DLV19X7Y",
       "website_product_id": "",
-      "available": 0,
-      "in_stock": false,
+      "available": 6,
+      "in_stock": true,
       "fba": 0,
-      "wfs": 0,
+      "wfs": 6,
       "buffer": 0,
       "days_of_cover": null,
       "inbound": 12
@@ -466,12 +466,12 @@
       "sku": "Y5-C6HY-68LV",
       "asin": "B0DLWTG5XN",
       "website_product_id": "",
-      "available": 4,
+      "available": 3,
       "in_stock": true,
       "fba": 0,
-      "wfs": 4,
+      "wfs": 3,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 24.0,
       "inbound": 30
     },
     {
@@ -516,7 +516,7 @@
       "fba": 66,
       "wfs": 54,
       "buffer": 0,
-      "days_of_cover": 240.0,
+      "days_of_cover": 320.0,
       "inbound": 0
     },
     {
@@ -531,7 +531,7 @@
       "fba": 179,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 176.6,
+      "days_of_cover": 206.0,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 177,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 533.3,
+      "days_of_cover": 800.0,
       "inbound": 0
     }
   ]
