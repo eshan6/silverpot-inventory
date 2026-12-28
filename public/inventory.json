@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:43:39+00:00",
+  "generated_at": "2026-12-28T14:07:17+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -16,12 +16,12 @@
       "sku": "R9-D7AT-S5WW",
       "asin": "B0DLGWMV7R",
       "website_product_id": "",
-      "available": 63,
+      "available": 61,
       "in_stock": true,
       "fba": 60,
-      "wfs": 3,
+      "wfs": 1,
       "buffer": 0,
-      "days_of_cover": 36.0,
+      "days_of_cover": 32.5,
       "inbound": 48
     },
     {
@@ -106,12 +106,12 @@
       "sku": "2R-SB56-O2TT",
       "asin": "B0DLTJD2Y4",
       "website_product_id": "",
-      "available": 21,
+      "available": 20,
       "in_stock": true,
-      "fba": 21,
+      "fba": 20,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 160.0,
       "inbound": 0
     },
     {
@@ -121,12 +121,12 @@
       "sku": "UZ-LPS9-WKKW",
       "asin": "B0DLTGRYKT",
       "website_product_id": "",
-      "available": 25,
+      "available": 24,
       "in_stock": true,
-      "fba": 16,
+      "fba": 15,
       "wfs": 9,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 192.0,
       "inbound": 0
     },
     {
@@ -211,10 +211,10 @@
       "sku": "8L-FFDL-RR3O",
       "asin": "B0DLTZ2612",
       "website_product_id": "",
-      "available": 7,
+      "available": 31,
       "in_stock": true,
       "fba": 7,
-      "wfs": 0,
+      "wfs": 24,
       "buffer": 0,
       "days_of_cover": null,
       "inbound": 30
@@ -316,12 +316,12 @@
       "sku": "9J-T8HS-C66T",
       "asin": "B0DLV1PB82",
       "website_product_id": "",
-      "available": 22,
+      "available": 21,
       "in_stock": true,
-      "fba": 22,
+      "fba": 21,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 168.0,
       "inbound": 18
     },
     {
@@ -466,12 +466,12 @@
       "sku": "Y5-C6HY-68LV",
       "asin": "B0DLWTG5XN",
       "website_product_id": "",
-      "available": 3,
+      "available": 2,
       "in_stock": true,
       "fba": 0,
-      "wfs": 3,
+      "wfs": 2,
       "buffer": 0,
-      "days_of_cover": 24.0,
+      "days_of_cover": 8.0,
       "inbound": 30
     },
     {
@@ -496,12 +496,12 @@
       "sku": "SE-3UPE-IO7M",
       "asin": "",
       "website_product_id": "",
-      "available": 181,
+      "available": 180,
       "in_stock": true,
-      "fba": 181,
+      "fba": 180,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 1440.0,
       "inbound": 0
     },
     {
@@ -511,12 +511,12 @@
       "sku": "X4-NBPO-69NU",
       "asin": "",
       "website_product_id": "",
-      "available": 120,
+      "available": 119,
       "in_stock": true,
       "fba": 66,
-      "wfs": 54,
+      "wfs": 53,
       "buffer": 0,
-      "days_of_cover": 320.0,
+      "days_of_cover": 476.0,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 206,
+      "available": 205,
       "in_stock": true,
-      "fba": 179,
+      "fba": 178,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 206.0,
+      "days_of_cover": 205.0,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 177,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 800.0,
+      "days_of_cover": 1600.0,
       "inbound": 0
     }
   ]
