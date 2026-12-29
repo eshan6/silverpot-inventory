@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:07:17+00:00",
+  "generated_at": "2026-12-29T13:27:28+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 60,
       "wfs": 1,
       "buffer": 0,
-      "days_of_cover": 32.5,
+      "days_of_cover": 40.7,
       "inbound": 48
     },
     {
@@ -46,12 +46,12 @@
       "sku": "CA-1KR5-XQKF",
       "asin": "B0DLNXW93Y",
       "website_product_id": "",
-      "available": 17,
+      "available": 15,
       "in_stock": true,
-      "fba": 17,
+      "fba": 15,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 60.0,
       "inbound": 0
     },
     {
@@ -241,12 +241,12 @@
       "sku": "LW-IYO9-UF6F",
       "asin": "B0DLV19X7Y",
       "website_product_id": "",
-      "available": 6,
+      "available": 4,
       "in_stock": true,
       "fba": 0,
-      "wfs": 6,
+      "wfs": 4,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 14.0,
       "inbound": 12
     },
     {
@@ -316,12 +316,12 @@
       "sku": "9J-T8HS-C66T",
       "asin": "B0DLV1PB82",
       "website_product_id": "",
-      "available": 21,
+      "available": 56,
       "in_stock": true,
-      "fba": 21,
-      "wfs": 0,
+      "fba": 20,
+      "wfs": 36,
       "buffer": 0,
-      "days_of_cover": 168.0,
+      "days_of_cover": 392.0,
       "inbound": 18
     },
     {
@@ -391,12 +391,12 @@
       "sku": "LC-V1UX-GB2V",
       "asin": "B0DLWTCTQX",
       "website_product_id": "",
-      "available": 27,
+      "available": 26,
       "in_stock": true,
-      "fba": 19,
+      "fba": 18,
       "wfs": 8,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 208.0,
       "inbound": 6
     },
     {
@@ -486,7 +486,7 @@
       "fba": 200,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 800.0,
+      "days_of_cover": null,
       "inbound": 0
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 205,
+      "available": 204,
       "in_stock": true,
-      "fba": 178,
+      "fba": 177,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 205.0,
+      "days_of_cover": 204.0,
       "inbound": 0
     },
     {
