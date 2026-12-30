@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:27:28+00:00",
+  "generated_at": "2026-12-30T12:45:07+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 60,
       "wfs": 1,
       "buffer": 0,
-      "days_of_cover": 40.7,
+      "days_of_cover": 48.8,
       "inbound": 48
     },
     {
@@ -436,12 +436,12 @@
       "sku": "PF-6T0V-4EIV",
       "asin": "B0DLWWT372",
       "website_product_id": "",
-      "available": 55,
+      "available": 53,
       "in_stock": true,
       "fba": 39,
-      "wfs": 16,
+      "wfs": 14,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 212.0,
       "inbound": 0
     },
     {
@@ -466,12 +466,12 @@
       "sku": "Y5-C6HY-68LV",
       "asin": "B0DLWTG5XN",
       "website_product_id": "",
-      "available": 2,
+      "available": 1,
       "in_stock": true,
       "fba": 0,
-      "wfs": 2,
+      "wfs": 1,
       "buffer": 0,
-      "days_of_cover": 8.0,
+      "days_of_cover": 2.7,
       "inbound": 30
     },
     {
@@ -526,12 +526,12 @@
       "sku": "M6-VQP9-KZDY",
       "asin": "",
       "website_product_id": "",
-      "available": 204,
+      "available": 203,
       "in_stock": true,
-      "fba": 177,
+      "fba": 176,
       "wfs": 27,
       "buffer": 0,
-      "days_of_cover": 204.0,
+      "days_of_cover": 284.2,
       "inbound": 0
     },
     {
@@ -541,12 +541,12 @@
       "sku": "1G-5XDW-C8O9",
       "asin": "",
       "website_product_id": "",
-      "available": 200,
+      "available": 199,
       "in_stock": true,
-      "fba": 177,
+      "fba": 176,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 1600.0,
+      "days_of_cover": 796.0,
       "inbound": 0
     }
   ]
