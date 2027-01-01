@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:59:54+00:00",
+  "generated_at": "2027-01-01T13:34:14+00:00",
   "source": "FBA fulfillable + WFS available-to-sell, less safety buffer",
   "sku_count": 36,
   "source_status": {
@@ -21,7 +21,7 @@
       "fba": 60,
       "wfs": 1,
       "buffer": 0,
-      "days_of_cover": 61.0,
+      "days_of_cover": 97.6,
       "inbound": 48
     },
     {
@@ -166,12 +166,12 @@
       "sku": "3X-OSTW-866E",
       "asin": "B0DLTJQ2VK",
       "website_product_id": "",
-      "available": 58,
+      "available": 57,
       "in_stock": true,
       "fba": 6,
-      "wfs": 52,
+      "wfs": 51,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 456.0,
       "inbound": 0
     },
     {
@@ -306,7 +306,7 @@
       "fba": 0,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": 0.0,
+      "days_of_cover": null,
       "inbound": 90
     },
     {
@@ -481,12 +481,12 @@
       "sku": "LI-IE63-L7K3",
       "asin": "",
       "website_product_id": "",
-      "available": 200,
+      "available": 199,
       "in_stock": true,
-      "fba": 200,
+      "fba": 199,
       "wfs": 0,
       "buffer": 0,
-      "days_of_cover": null,
+      "days_of_cover": 1592.0,
       "inbound": 0
     },
     {
@@ -511,12 +511,12 @@
       "sku": "X4-NBPO-69NU",
       "asin": "",
       "website_product_id": "",
-      "available": 119,
+      "available": 118,
       "in_stock": true,
-      "fba": 66,
+      "fba": 65,
       "wfs": 53,
       "buffer": 0,
-      "days_of_cover": 476.0,
+      "days_of_cover": 472.0,
       "inbound": 0
     },
     {
@@ -546,7 +546,7 @@
       "fba": 176,
       "wfs": 23,
       "buffer": 0,
-      "days_of_cover": 796.0,
+      "days_of_cover": 1592.0,
       "inbound": 0
     }
   ]
